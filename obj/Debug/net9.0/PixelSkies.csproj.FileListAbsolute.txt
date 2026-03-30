@@ -1,0 +1,14 @@
+/Users/chalaniweerarathna/Documents/DS/771/7.3D/PixelSkies/bin/Debug/net9.0/PixelSkies
+/Users/chalaniweerarathna/Documents/DS/771/7.3D/PixelSkies/bin/Debug/net9.0/PixelSkies.deps.json
+/Users/chalaniweerarathna/Documents/DS/771/7.3D/PixelSkies/bin/Debug/net9.0/PixelSkies.runtimeconfig.json
+/Users/chalaniweerarathna/Documents/DS/771/7.3D/PixelSkies/bin/Debug/net9.0/PixelSkies.dll
+/Users/chalaniweerarathna/Documents/DS/771/7.3D/PixelSkies/bin/Debug/net9.0/PixelSkies.pdb
+/Users/chalaniweerarathna/Documents/DS/771/7.3D/PixelSkies/obj/Debug/net9.0/PixelSkies.GeneratedMSBuildEditorConfig.editorconfig
+/Users/chalaniweerarathna/Documents/DS/771/7.3D/PixelSkies/obj/Debug/net9.0/PixelSkies.AssemblyInfoInputs.cache
+/Users/chalaniweerarathna/Documents/DS/771/7.3D/PixelSkies/obj/Debug/net9.0/PixelSkies.AssemblyInfo.cs
+/Users/chalaniweerarathna/Documents/DS/771/7.3D/PixelSkies/obj/Debug/net9.0/PixelSkies.csproj.CoreCompileInputs.cache
+/Users/chalaniweerarathna/Documents/DS/771/7.3D/PixelSkies/obj/Debug/net9.0/PixelSkies.dll
+/Users/chalaniweerarathna/Documents/DS/771/7.3D/PixelSkies/obj/Debug/net9.0/refint/PixelSkies.dll
+/Users/chalaniweerarathna/Documents/DS/771/7.3D/PixelSkies/obj/Debug/net9.0/PixelSkies.pdb
+/Users/chalaniweerarathna/Documents/DS/771/7.3D/PixelSkies/obj/Debug/net9.0/PixelSkies.genruntimeconfig.cache
+/Users/chalaniweerarathna/Documents/DS/771/7.3D/PixelSkies/obj/Debug/net9.0/ref/PixelSkies.dll
